@@ -1,0 +1,19 @@
+{
+  "backend/main.mo": "Empty Motoko actor with no exposed methods.",
+  "feature_evidence.json": "Feature evidence describing a styling update to the StationeryLetter opening line and listing related files and components.",
+  "frontend-file-summaries.txt": "Plain-text map of frontend file paths to brief summaries of each component and style file.",
+  "frontend/index.css": "Tailwind base theme variables for light and dark modes with OKLCH color tokens and global body styling.",
+  "frontend/index.html": "Basic HTML entry point mounting the React app and loading main.tsx.",
+  "frontend/src/App.tsx": "App component rendering the ScrapbookPage as the sole view.",
+  "frontend/src/components/GlassCard.tsx": "Glassmorphism wrapper component applying translucent, blurred styling.",
+  "frontend/src/components/PolaroidPhoto.tsx": "Polaroid-style photo component with rotation variations and a caption.",
+  "frontend/src/components/StationeryLetter.tsx": "Stationery-style love letter component with a bold dark‑blue opening line and signature styling.",
+  "frontend/src/hooks/useActor.ts": "Hook creating and refreshing a backend actor based on Internet Identity using React Query.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Context and hooks for managing Internet Identity login, stored identity, and auth client setup.",
+  "frontend/src/index.css": "Global fonts, soft dreamy color palette, glass-card, polaroid, and stationery-paper utility classes.",
+  "frontend/src/lib/utils.ts": "Utility merging Tailwind class names using clsx and tailwind-merge.",
+  "frontend/src/main.tsx": "React entry point wiring QueryClientProvider, InternetIdentityProvider, and rendering App.",
+  "frontend/src/pages/ScrapbookPage.tsx": "Single-page scrapbook containing header, reasons‑I‑love‑you grid, and the styled letter section.",
+  "frontend/tailwind.config.js": "Tailwind config extending theme colors, animations, fonts, and enabling typography, container queries, and animate plugins.",
+  "project_state.json": "Project metadata describing a romantic read‑only scrapbook site with aesthetic requirements, features, and architectural notes."
+}

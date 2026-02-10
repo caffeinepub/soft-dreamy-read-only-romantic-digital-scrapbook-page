@@ -1,0 +1,24 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Match Love Letter opening line styling to closing (dark blue + bold)",
+  "requirements": [
+    {
+      "id": "REQ-17",
+      "summary": "Make the Love Letter opening line match the closing line styling (dark blue + bold) without changing font, size, wording, or placement.",
+      "acceptanceCriteria": [
+        "In frontend/src/components/StationeryLetter.tsx, the opening line \"My Dearest Gullooo,\" renders in a dark blue color (same as the closing line).",
+        "The opening line \"My Dearest Gullooo,\" renders in bold weight (same as the closing line).",
+        "The opening line keeps the existing fairy/cursive typography and the same font size classes as before.",
+        "No other Love Letter text content, spacing, or layout changes."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/StationeryLetter.tsx",
+          "operation": "modify",
+          "description": "Update the opening line span class list so \"My Dearest Gullooo,\" uses the same dark-blue text color and bold weight as the closing line (e.g., align with the closing line's text-blue-900 and font-bold), while preserving the existing fairy-cursive font class, existing text size classes, wording, and placement. Ensure no other letter content or layout changes."
+        }
+      ]
+    }
+  ]
+}

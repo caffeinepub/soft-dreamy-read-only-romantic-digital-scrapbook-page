@@ -1,0 +1,10 @@
+{
+  "frontend/src/App.tsx": "Main application component that renders the single ScrapbookPage as the only view with no routing or theme controls.",
+  "frontend/src/index.css": "Global styles defining the Soft Dreamy light blue/pastel periwinkle color palette, glassmorphism effects, cursive fairy fonts with glow, polaroid frames, stationery paper styling, and the repeating floral background; sparkle overlay animations and related styles have been removed.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with custom OKLCH color tokens, Dancing Script cursive font, Quicksand sans-serif font, and custom border radius settings for the romantic scrapbook theme.",
+  "frontend/src/pages/ScrapbookPage.tsx": "Single-page scrapbook layout containing three sections (Header, Why I Love You grid, Love Letter stationery) with exact verbatim text matching the user's Valentine's Day message and responsive design; the \"Our Journey\" polaroid section has been removed.",
+  "frontend/src/components/GlassCard.tsx": "Reusable glassmorphism card component with frosted glass effect (translucent background, backdrop blur, subtle border and shadow) used throughout the scrapbook.",
+  "frontend/src/components/PolaroidPhoto.tsx": "Polaroid-style photo block component with white frame, rounded corners, soft shadow, caption area, and subtle rotation variations to mimic physical polaroids.",
+  "frontend/src/components/StationeryLetter.tsx": "Full-width stationery-style letter component displaying the complete love letter with the opening line \"My Dearest Gullooo,\" now styled in dark blue (text-blue-900) and bold to match the closing signature, while maintaining the cursive fairy font and existing layout.",
+  "frontend/src/lib/utils.ts": "Utility function for merging Tailwind CSS classes using clsx and tailwind-merge."
+}

@@ -1,0 +1,40 @@
+{
+  "kind": "build_request",
+  "title": "Match Love Letter opening line styling to closing (dark blue + bold)",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-17",
+      "text": "Update the Love Letter opening line text \"My Dearest Gullooo,\" in the StationeryLetter component to match the closing line styling by rendering it in dark blue and bold, while keeping its existing cursive font styling, size, wording, and placement unchanged.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "Finally change the beginning of the letter i.e \"my dearest gullooo\" as the same as the end i.e dark blue and bold"
+        ]
+      },
+      "acceptanceCriteria": [
+        "In frontend/src/components/StationeryLetter.tsx, the opening line \"My Dearest Gullooo,\" renders in a dark blue color (same as the closing line).",
+        "The opening line \"My Dearest Gullooo,\" renders in bold weight (same as the closing line).",
+        "The opening line keeps the existing fairy/cursive typography and the same font size classes as before.",
+        "No other Love Letter text content, spacing, or layout changes."
+      ]
+    }
+  ],
+  "constraints": [
+    "Frontend immutable paths must not be edited (frontend/src/hooks/useInternetIdentity.ts, frontend/src/hooks/useInternetIdentity.tsx, frontend/src/hooks/useActor.ts, frontend/src/main.tsx, frontend/src/components/ui).",
+    "Do not add any editing UI or content mutation endpoints; the scrapbook remains read-only and static.",
+    "Keep backend unchanged (single empty actor remains acceptable)."
+  ],
+  "nonGoals": [
+    "Changing the Love Letter body wording or punctuation.",
+    "Changing the Love Letter closing line styling (already dark blue and bold).",
+    "Any new sections or additional scrapbook features."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

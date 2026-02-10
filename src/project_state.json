@@ -1,0 +1,209 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 13,
+  "summary": "Romantic read-only digital scrapbook web page with soft dreamy light blue/pastel periwinkle theme, glassmorphism text cards, floral/heart background illustrations, and dedicated sections (Header, Why I Love You grid, Love Letter stationery block).",
+  "architectural_notes": [
+    "Site should be published as read-only/non-editable to preserve layout and special fonts exactly as designed.",
+    "Header main heading text should match exactly: \"To my favorite person. Happy Valentine's Day, Gullooo!\" (elegant glowing cursive with fairy-like sparkle effect).",
+    "Header heading should not use any popping light/sparkle animation/effect."
+  ],
+  "known_issues": [],
+  "isFixRequest": true,
+  "existing_features": [
+    {
+      "id": "feature-create-a-single-page-read-only-romantic-digital-scrapbook-with-a-light-blue-pastel-periwinkle-soft-dreamy-aesthetic-using-a-subtle-illustrated-background-motif-of-daisies-wildflowers-and-tiny-floating-hearts-across-the-entire-page",
+      "title": "Create a single-page, read-only romantic digital scrapbook with a light blue + pastel periwinkle “Soft Dreamy” aesthetic, using a subtle illustrated background motif of daisies, wildflowers, and tiny floating hearts across the entire page.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-use-glassmorphism-frosted-glass-cards-for-all-text-content-blocks-header-text-section-titles-love-grid-items-and-love-letter-including-consistent-blur-translucency-border-and-soft-shadow-styling",
+      "title": "Use glassmorphism (frosted glass) cards for all text content blocks (header text, section titles, love grid items, and love letter), including consistent blur, translucency, border, and soft shadow styling.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-the-header-section-with-the-exact-main-heading-text-happy-valentine-to-my-favorite-person-happy-valentine-s-day-gullooo-styled-in-an-elegant-glowing-cursive-font-with-a-fairy-like-sparkle-effect",
+      "title": "Implement the Header section with the exact main heading text: \"Happy Valentine to my favorite person. Happy Valentine's Day, Gullooo!\" styled in an elegant glowing cursive font with a fairy-like sparkle effect.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-an-our-journey-section-containing-multiple-stylized-photo-blocks-that-resemble-physical-polaroids-soft-rounded-corners-and-a-white-border-arranged-responsively",
+      "title": "Add an “Our Journey” section containing multiple stylized photo blocks that resemble physical polaroids (soft rounded corners and a white border), arranged responsively.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-why-i-love-you-section-implemented-as-a-decorative-grid-with-exactly-four-items-using-the-provided-titles-and-descriptions",
+      "title": "Add a “Why I Love You” section implemented as a decorative grid with exactly four items using the provided titles and descriptions.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-full-width-love-letter-section-using-a-stationery-style-block-that-contains-the-provided-body-text-and-a-closing-line-in-the-same-cursive-fairy-style-as-the-heading-slightly-smaller",
+      "title": "Add a full-width “Love Letter” section using a stationery-style block that contains the provided body text and a closing line in the same cursive fairy-style as the heading (slightly smaller).",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-ensure-the-published-scrapbook-is-read-only-and-non-editable-do-not-include-any-editing-ui-inline-content-editing-admin-panels-or-content-mutation-endpoints-all-content-is-static-and-rendered-from-frontend-code-assets",
+      "title": "Ensure the published scrapbook is read-only and non-editable: do not include any editing UI, inline content editing, admin panels, or content mutation endpoints; all content is static and rendered from frontend code/assets.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-and-apply-a-coherent-high-end-cute-and-aesthetic-visual-system-consistent-with-the-user-s-specified-soft-dreamy-glassmorphism-direction-typography-pairing-cursive-display-readable-body-spacing-scale-ornamental-accents-and-consistent-section-layout-rhythm",
+      "title": "Add and apply a coherent, high-end “cute and aesthetic” visual system consistent with the user’s specified Soft Dreamy + glassmorphism direction: typography pairing (cursive display + readable body), spacing scale, ornamental accents, and consistent section layout rhythm.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-when-new-images-are-generated-for-the-design-store-them-as-static-assets-under-frontend-public-assets-generated-and-reference-them-directly-from-the-frontend-do-not-proxy-images-through-the-backend",
+      "title": "When new images are generated for the design, store them as static assets under frontend/public/assets/generated and reference them directly from the frontend (do not proxy images through the backend).",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-header-main-heading-text-to-match-the-user-provided-copy-exactly-to-my-favorite-person-happy-valentine-s-day-gullooo-while-keeping-the-existing-elegant-glowing-cursive-styling-and-fairy-like-sparkle-effect",
+      "title": "Update the Header main heading text to match the user-provided copy exactly: \" To my favorite person. Happy Valentine's Day, Gullooo!\" while keeping the existing elegant glowing cursive styling and fairy-like sparkle effect.",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-ensure-the-love-letter-body-text-and-closing-render-exactly-as-provided-by-the-user-verbatim-preserving-punctuation-and-wording-while-keeping-the-existing-stationery-style-full-width-block-and-cursive-closing-styling",
+      "title": "Ensure the Love Letter body text and closing render exactly as provided by the user (verbatim), preserving punctuation and wording, while keeping the existing stationery-style full-width block and cursive closing styling.",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-remove-the-pictures-section-the-our-journey-section-with-polaroid-style-photo-blocks-from-the-scrapbook-page-so-it-no-longer-renders-anywhere-in-the-ui",
+      "title": "Remove the pictures section (the \"Our Journey\" section with polaroid-style photo blocks) from the scrapbook page so it no longer renders anywhere in the UI.",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-remove-the-popping-light-sparkle-effect-from-the-main-heading-while-keeping-the-existing-heading-text-and-cursive-glow-styling-intact",
+      "title": "Remove the popping light/sparkle effect from the main heading while keeping the existing heading text and cursive/glow styling intact.",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-darken-the-love-letter-text-color-in-the-stationery-letter-so-it-is-more-readable-against-the-stationery-paper-background-while-keeping-the-existing-love-letter-wording-layout-and-styling-otherwise-unchanged",
+      "title": "Darken the Love Letter text color in the stationery letter so it is more readable against the stationery-paper background, while keeping the existing Love Letter wording, layout, and styling otherwise unchanged.",
+      "reqIds": [
+        "REQ-14"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-make-the-love-letter-text-the-content-inside-the-stationeryletter-component-render-in-bold-font-weight-while-keeping-all-wording-layout-spacing-and-existing-stationery-paper-styling-unchanged",
+      "title": "Make the Love Letter text (the content inside the StationeryLetter component) render in bold font weight while keeping all wording, layout, spacing, and existing stationery-paper styling unchanged.",
+      "reqIds": [
+        "REQ-15"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-style-the-love-letter-closing-line-text-forever-yours-your-favourite-person-3-to-be-dark-blue-and-bold-while-keeping-its-existing-cursive-styling-and-alignment",
+      "title": "Style the Love Letter closing line text \"Forever yours, Your favourite person <3!\" to be dark blue and bold, while keeping its existing cursive styling and alignment.",
+      "reqIds": [
+        "REQ-16"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-love-letter-opening-line-text-my-dearest-gullooo-in-the-stationeryletter-component-to-match-the-closing-line-styling-by-rendering-it-in-dark-blue-and-bold-while-keeping-its-existing-cursive-font-styling-size-wording-and-placement-unchanged",
+      "title": "Update the Love Letter opening line text \"My Dearest Gullooo,\" in the StationeryLetter component to match the closing line styling by rendering it in dark blue and bold, while keeping its existing cursive font styling, size, wording, and placement unchanged.",
+      "reqIds": [
+        "REQ-17"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Create a permanent/read-only romantic digital scrapbook web page with light blue + pastel periwinkle 'Soft Dreamy' aesthetic and subtle daisy/wildflower/heart background illustrations.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Implement glassmorphism (frosted glass) cards for all text content, including elegant glowing cursive heading with fairy-like sparkle effect.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Add 'Why I Love You' decorative grid containing 4 provided love points with titles and descriptions.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Add full-width stationery-style 'Love Letter' block with provided body text and cursive fairy-style closing.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Remove the pictures/“Our Journey” photo (polaroid) section from the page.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Remove the popping light/sparkle effect from the header heading (keep the heading text styling otherwise).",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Darken the font color of the Love Letter text for better readability (keep styling/layout otherwise unchanged).",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-9",
+      "summary": "Make the Love Letter text bold, and style the closing line \"forever yours your favourite person <3!\" as dark blue and bold.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-10",
+      "summary": "Style the Love Letter opening line \"my dearest gullooo\" to match the ending styling (dark blue and bold).",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "projectName": "Soft Dreamy Read-Only Romantic Digital Scrapbook Page",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

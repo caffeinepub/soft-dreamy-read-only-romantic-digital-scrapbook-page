@@ -1,0 +1,23 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-update-the-love-letter-opening-line-text-my-dearest-gullooo-in-the-stationeryletter-component-to-match-the-closing-line-styling-by-rendering-it-in-dark-blue-and-bold-while-keeping-its-existing-cursive-font-styling-size-wording-and-placement-unchanged",
+      "featureTitle": "Update the Love Letter opening line text \"My Dearest Gullooo,\" in the StationeryLetter component to match the closing line styling by rendering it in dark blue and bold, while keeping its existing cursive font styling, size, wording, and placement unchanged.",
+      "files": [
+        "frontend/src/components/StationeryLetter.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-17"
+      ],
+      "confidence": "high"
+    }
+  ]
+}
